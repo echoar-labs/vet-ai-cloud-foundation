@@ -27,3 +27,15 @@ variable "default_region" {
   type        = string
   default     = "us-central1"
 }
+
+variable "prod_project_id" {
+  description = "GCP Project that owns the production consultation-sessions bucket."
+  type        = string
+  default     = "iniapet-producao"
+}
+
+variable "dev_project_id" {
+  description = "GCP Project that owns the development consultation-sessions buckets."
+  type        = string
+  default     = "vetsia-829e0"
+}
